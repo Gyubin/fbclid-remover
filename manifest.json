@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "FBCLID Remover",
+  "version": "1.0.0",
+  "description": "Automatically removes the fbclid query parameter from page URLs.",
+  "permissions": [
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
